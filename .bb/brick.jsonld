@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "norman-susdat-pollutants",
+  "schema:description": "The NORMAN Suspect List Exchange (SusDat) merges over 100 suspect lists from the NORMAN Network member contributions and other sources. It serves as a central database for emerging environmental pollutants. The dataset includes chemical identifiers (SMILES, InChI, CAS RN, Name), structural information, and predicted/experimental properties (such as retention time index, mass spectral information, toxicity data where available). It is widely used in non-target screening (NTS) of environmental samples (water, soil, biota) to identify potential contaminants. The database is actively curated and maintained by the NORMAN Association.",
+  "schema:keywords": ["environmental-chemistry", "pollutants", "toxicology", "non-target-screening", "emerging-contaminants", "suspect-list", "mass-spectrometry"],
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://zenodo.org/records/15741861",
+    "schema:name": "NORMAN Suspect List Exchange (SusDat) - Latest Version",
+    "dcterms:publisher": "NORMAN Association",
+    "dcterms:issued": "2025",
+    "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+    "schema:citation": "NORMAN Network. (2025). NORMAN Suspect List Exchange (SusDat). Zenodo. https://doi.org/10.5281/zenodo.2664077"
+  },
+  "dcterms:accessRights": "Public",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}

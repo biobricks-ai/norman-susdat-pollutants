@@ -1,0 +1,119 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "norman_id",
+          "titles": "NORMAN ID",
+          "dc:description": "Unique identifier assigned by NORMAN SusDat",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "compound_name",
+          "titles": "Compound Name",
+          "dc:description": "Name of the chemical substance",
+          "datatype": "string"
+        },
+        {
+          "name": "cas_rn",
+          "titles": "CAS RN",
+          "dc:description": "CAS Registry Number",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446"
+        },
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "inchi",
+          "titles": "InChI",
+          "dc:description": "International Chemical Identifier",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000113"
+        },
+        {
+          "name": "inchikey",
+          "titles": "InChIKey",
+          "dc:description": "Hashed InChI",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000059"
+        },
+        {
+          "name": "formula",
+          "titles": "Formula",
+          "dc:description": "Molecular formula",
+          "datatype": "string"
+        },
+        {
+          "name": "monoisotopic_mass",
+          "titles": "Monoisotopic Mass",
+          "dc:description": "Monoisotopic mass of the compound",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216"
+        },
+        {
+          "name": "m_plus_h",
+          "titles": "[M+H]+",
+          "dc:description": "Mass of the [M+H]+ adduct",
+          "datatype": "number"
+        },
+        {
+          "name": "m_minus_h",
+          "titles": "[M-H]-",
+          "dc:description": "Mass of the [M-H]- adduct",
+          "datatype": "number"
+        },
+        {
+          "name": "logkow_predicted",
+          "titles": "LogKow (Predicted)",
+          "dc:description": "Predicted Octanol-Water Partition Coefficient (EPISuite)",
+          "datatype": "number"
+        },
+        {
+          "name": "logkow_experimental",
+          "titles": "LogKow (Experimental)",
+          "dc:description": "Experimental Octanol-Water Partition Coefficient",
+          "datatype": "number"
+        },
+        {
+          "name": "tetrahymena_pyriformis_toxicity",
+          "titles": "Tetrahymena Toxicity",
+          "dc:description": "Toxicity to Tetrahymena pyriformis",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "daphnia_toxicity",
+          "titles": "Daphnia Toxicity",
+          "dc:description": "Toxicity to Daphnia magna",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "algae_toxicity",
+          "titles": "Algae Toxicity",
+          "dc:description": "Toxicity to Algae",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        },
+        {
+          "name": "pimephales_promelas_toxicity",
+          "titles": "Fish Toxicity",
+          "dc:description": "Toxicity to Pimephales promelas (Fathead Minnow)",
+          "datatype": "number",
+          "propertyUrl": "http://purl.obolibrary.org/obo/OBI_0001927"
+        }
+      ],
+      "primaryKey": "norman_id",
+      "aboutUrl": "http://www.norman-network.com/nds/susdat/view/{norman_id}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
