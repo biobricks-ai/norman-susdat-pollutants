@@ -1,0 +1,43 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/norman-susdat-pollutants",
+  "dcterms:title": "NORMAN Suspect List Exchange (SusDat) - Merged NORMAN Suspect List",
+  "dcterms:description": "The NORMAN Suspect List Exchange merged substance database (SusDat), which consolidates 100+ suspect lists contributed by NORMAN Network members and other sources into a central database of emerging environmental pollutants with chemical identifiers, structures and predicted/experimental properties for non-target screening. This brick downloads the latest version resolved from Zenodo concept DOI 10.5281/zenodo.2664077 (at build time, record 15741861).",
+  "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+  "biobricks:licenseName": "CC BY 4.0",
+  "biobricks:licenseClass": "attribution",
+  "biobricks:merckCommercialUse": "conditional",
+  "dcterms:creator": "NORMAN Network (NORMAN Suspect List Exchange)",
+  "dcterms:publisher": "NORMAN Network via Zenodo",
+  "dcterms:identifier": "doi:10.5281/zenodo.2664077",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "concept_doi = \"10.5281/zenodo.2664077\" ... print(f\"Searching for latest version of dataset with Concept DOI: {concept_doi}\")",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/provenance.jsonld",
+      "quote": "\"schema:url\": \"https://zenodo.org/records/15741861\", \"dcterms:license\": \"https://creativecommons.org/licenses/by/4.0/\", \"schema:citation\": \"NORMAN Network. (2025). NORMAN Suspect List Exchange (SusDat). Zenodo. https://doi.org/10.5281/zenodo.2664077\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://zenodo.org/records/15741861",
+      "quote": "License: Creative Commons Attribution 4.0 International",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by annotation agent (Claude). Download stage resolves the latest version of Zenodo concept DOI 10.5281/zenodo.2664077 (the merged NORMAN SusDat series; at build time record 15741861). The authoritative Zenodo record page for that series states 'Creative Commons Attribution 4.0 International', matching the brick's .bb/brick.jsonld and .bb/provenance.jsonld. The download always tracks the newest SusDat version, but the CC BY 4.0 license is uniform across the series. Class=attribution, commercial use=conditional (attribution required by CC BY).",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://zenodo.org/records/15741861",
+      "dcterms:title": "S0 | SUSDAT | Merged NORMAN Suspect List: SusDat (latest of concept 10.5281/zenodo.2664077)",
+      "dcterms:license": "https://creativecommons.org/licenses/by/4.0/",
+      "dcterms:publisher": "NORMAN Network",
+      "dcat:landingPage": "https://doi.org/10.5281/zenodo.2664077"
+    }
+  ]
+}
